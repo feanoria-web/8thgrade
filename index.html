@@ -1106,6 +1106,34 @@
             animation: slideIn 0.5s;
         }
 
+        /* Reveal single answer button */
+        .reveal-single {
+            margin-top: 15px;
+            padding: 12px 25px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            border-radius: 25px;
+            font-size: 1.1em;
+            cursor: pointer;
+            transition: all 0.3s;
+            font-weight: bold;
+        }
+
+        .reveal-single:hover:not(:disabled) {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+
+        .reveal-single:disabled {
+            cursor: default;
+            opacity: 0.9;
+        }
+
+        .single-answer {
+            animation: fadeIn 0.5s;
+        }
+
         @media (max-width: 768px) {
             .container {
                 padding: 20px;
@@ -1626,50 +1654,50 @@
 
         <!-- Page 12: Matching Activity -->
         <div class="page" id="page12">
-            <h1>🎯 Matching Activity</h1>
+            <h1>🎯 Match Friendship Words with Meanings</h1>
 
             <p class="instruction">
-                📖 <strong>Instructions:</strong> Match the invitations on the left with the correct responses on the right!
-                Pay attention to the details - each response has a specific reason that matches the invitation!
+                📖 <strong>Instructions:</strong> Match each friendship word on the left with its simple meaning on the right!
+                These are the vocabulary words from the beginning of the lesson.
             </p>
 
             <div class="question-container">
                 <div class="matching-container">
                     <div class="matching-column">
-                        <h3>Invitations</h3>
+                        <h3>💎 Friendship Words</h3>
                         <div class="matching-item" data-id="1" data-type="invitation">
-                            "Would you like to go swimming at the pool?"
+                            BUDDY
                         </div>
                         <div class="matching-item" data-id="2" data-type="invitation">
-                            "How about watching a movie tonight?"
+                            COUNT ON
                         </div>
                         <div class="matching-item" data-id="3" data-type="invitation">
-                            "Let's go to the Italian restaurant for dinner!"
+                            BACK UP
                         </div>
                         <div class="matching-item" data-id="4" data-type="invitation">
-                            "Would you like to join our book club meeting?"
+                            HONEST
                         </div>
                         <div class="matching-item" data-id="5" data-type="invitation">
-                            "How about playing soccer this afternoon?"
+                            RELIABLE
                         </div>
                     </div>
 
                     <div class="matching-column">
-                        <h3>Responses</h3>
-                        <div class="matching-item" data-id="4" data-type="response">
-                            "That sounds great! I love reading!"
-                        </div>
-                        <div class="matching-item" data-id="1" data-type="response">
-                            "I'm sorry, but I can't swim. I never learned."
+                        <h3>📝 Simple Meanings</h3>
+                        <div class="matching-item" data-id="3" data-type="response">
+                            Support your friend
                         </div>
                         <div class="matching-item" data-id="5" data-type="response">
-                            "I'd love to, but I forgot my sports shoes at home."
+                            You can trust this person
                         </div>
-                        <div class="matching-item" data-id="3" data-type="response">
-                            "No, thanks. I'm allergic to cheese and tomatoes."
+                        <div class="matching-item" data-id="1" data-type="response">
+                            A close friend
+                        </div>
+                        <div class="matching-item" data-id="4" data-type="response">
+                            Always tell the truth
                         </div>
                         <div class="matching-item" data-id="2" data-type="response">
-                            "I'd love to, but I already watched all the new movies."
+                            Trust and depend on someone
                         </div>
                     </div>
                 </div>
@@ -1866,7 +1894,7 @@
 
             <div class="question-container">
                 <div class="question-box">
-                    <h3><span class="question-number">1</span> A: "Would you like to go swimming at the pool?"<br>B: _____</h3>
+                    <h3><span class="question-number">1</span> Burak: "Would you like to go swimming at the pool?"<br>Cem: _____</h3>
                     <div class="options" data-question="fib1">
                         <div class="option" data-answer="a">a) That sounds great! I need to buy new shoes.</div>
                         <div class="option" data-answer="b" data-correct="true">b) I'm sorry, but I can't swim. I never learned.</div>
@@ -1875,7 +1903,7 @@
                 </div>
 
                 <div class="question-box">
-                    <h3><span class="question-number">2</span> A: "How about going to the Italian restaurant for dinner?"<br>B: _____</h3>
+                    <h3><span class="question-number">2</span> Selin: "How about going to the Italian restaurant for dinner?"<br>Burak: _____</h3>
                     <div class="options" data-question="fib2">
                         <div class="option" data-answer="a">a) I'd love to! My dog is very cute.</div>
                         <div class="option" data-answer="b" data-correct="true">b) No, thanks. I'm allergic to cheese and tomatoes.</div>
@@ -1884,7 +1912,7 @@
                 </div>
 
                 <div class="question-box">
-                    <h3><span class="question-number">3</span> A: "Let's watch a horror movie tonight!"<br>B: _____</h3>
+                    <h3><span class="question-number">3</span> Cem: "Let's watch a horror movie tonight!"<br>Selin: _____</h3>
                     <div class="options" data-question="fib3">
                         <div class="option" data-answer="a">a) Sure! The weather is beautiful today.</div>
                         <div class="option" data-answer="b" data-correct="true">b) I'd love to, but I don't like scary movies. How about comedy?</div>
@@ -1893,7 +1921,7 @@
                 </div>
 
                 <div class="question-box">
-                    <h3><span class="question-number">4</span> A: "Would you like some breakfast? I'm at the café."<br>B: _____</h3>
+                    <h3><span class="question-number">4</span> Burak: "Would you like some breakfast? I'm at the café."<br>Selin: _____</h3>
                     <div class="options" data-question="fib4">
                         <div class="option" data-answer="a">a) I'd love to! My sister lives in Paris.</div>
                         <div class="option" data-answer="b" data-correct="true">b) No, thanks. I'm full. I just ate at home.</div>
@@ -1902,7 +1930,7 @@
                 </div>
 
                 <div class="question-box">
-                    <h3><span class="question-number">5</span> A: "Can you come to my birthday party on Saturday?"<br>B: _____</h3>
+                    <h3><span class="question-number">5</span> Selin: "Can you come to my birthday party on Saturday?"<br>Cem: _____</h3>
                     <div class="options" data-question="fib5">
                         <div class="option" data-answer="a" data-correct="true">a) I'm sorry, but I can't. My cousin is visiting that day.</div>
                         <div class="option" data-answer="b">b) Sure! I like pizza very much.</div>
@@ -1911,7 +1939,7 @@
                 </div>
 
                 <div class="question-box">
-                    <h3><span class="question-number">6</span> A: "Let's play basketball this afternoon!"<br>B: _____</h3>
+                    <h3><span class="question-number">6</span> Cem: "Let's play basketball this afternoon!"<br>Burak: _____</h3>
                     <div class="options" data-question="fib6">
                         <div class="option" data-answer="a">a) I'd love to! My cat is sleeping on the sofa.</div>
                         <div class="option" data-answer="b" data-correct="true">b) I'm sorry, but I can't. I forgot my sports shoes at home.</div>
@@ -1920,7 +1948,7 @@
                 </div>
 
                 <div class="question-box">
-                    <h3><span class="question-number">7</span> A: "Would you like to join our book club meeting?"<br>B: _____</h3>
+                    <h3><span class="question-number">7</span> Burak: "Would you like to join our book club meeting?"<br>Selin: _____</h3>
                     <div class="options" data-question="fib7">
                         <div class="option" data-answer="a" data-correct="true">a) That sounds great! I love reading novels!</div>
                         <div class="option" data-answer="b">b) Sure! I need to wash my car today.</div>
@@ -1929,7 +1957,7 @@
                 </div>
 
                 <div class="question-box">
-                    <h3><span class="question-number">8</span> A: "How about going for a walk in the park?"<br>B: _____</h3>
+                    <h3><span class="question-number">8</span> Selin: "How about going for a walk in the park?"<br>Cem: _____</h3>
                     <div class="options" data-question="fib8">
                         <div class="option" data-answer="a">a) I'm sorry! My favorite color is green.</div>
                         <div class="option" data-answer="b" data-correct="true">b) Yeah, that sounds fun! I'd love to!</div>
@@ -1938,7 +1966,7 @@
                 </div>
 
                 <div class="question-box">
-                    <h3><span class="question-number">9</span> A: "Let's go shopping at the mall this weekend!"<br>B: _____</h3>
+                    <h3><span class="question-number">9</span> Cem: "Let's go shopping at the mall this weekend!"<br>Selin: _____</h3>
                     <div class="options" data-question="fib9">
                         <div class="option" data-answer="a">a) Great idea! My birthday is in December.</div>
                         <div class="option" data-answer="b" data-correct="true">b) I'm sorry, but I can't. I must help my dad with the garden.</div>
@@ -1947,7 +1975,7 @@
                 </div>
 
                 <div class="question-box">
-                    <h3><span class="question-number">10</span> A: "We're going to the beach tomorrow. Want to join us?"<br>B: _____</h3>
+                    <h3><span class="question-number">10</span> Burak: "We're going to the beach tomorrow. Want to join us?"<br>Selin: _____</h3>
                     <div class="options" data-question="fib10">
                         <div class="option" data-answer="a">a) That sounds fun! I'm learning to play guitar.</div>
                         <div class="option" data-answer="b">b) Sure! My mom is a teacher at school.</div>
@@ -2160,6 +2188,202 @@
             </div>
         </div>
 
+        <!-- Page 17: True/False Activity (Backup) -->
+        <div class="page" id="page17">
+            <h1>✅❌ True or False?</h1>
+
+            <p class="instruction">
+                📖 <strong>Instructions:</strong> Read each statement and decide if it's TRUE or FALSE based on the story!
+            </p>
+
+            <div class="question-container">
+                <div class="question-box">
+                    <h3><span class="question-number">1</span> Selin, Burak, and Cem are good friends.</h3>
+                    <div class="options" data-question="tf1">
+                        <div class="option" data-answer="a" data-correct="true">a) TRUE</div>
+                        <div class="option" data-answer="b">b) FALSE</div>
+                    </div>
+                </div>
+
+                <div class="question-box">
+                    <h3><span class="question-number">2</span> Selin ate breakfast at the café with Burak.</h3>
+                    <div class="options" data-question="tf2">
+                        <div class="option" data-answer="a">a) TRUE</div>
+                        <div class="option" data-answer="b" data-correct="true">b) FALSE</div>
+                    </div>
+                </div>
+
+                <div class="question-box">
+                    <h3><span class="question-number">3</span> Cem invited his friends to go to the park.</h3>
+                    <div class="options" data-question="tf3">
+                        <div class="option" data-answer="a" data-correct="true">a) TRUE</div>
+                        <div class="option" data-answer="b">b) FALSE</div>
+                    </div>
+                </div>
+
+                <div class="question-box">
+                    <h3><span class="question-number">4</span> Burak loves horror movies.</h3>
+                    <div class="options" data-question="tf4">
+                        <div class="option" data-answer="a">a) TRUE</div>
+                        <div class="option" data-answer="b" data-correct="true">b) FALSE</div>
+                    </div>
+                </div>
+
+                <div class="question-box">
+                    <h3><span class="question-number">5</span> Selin had to help her dad with shopping.</h3>
+                    <div class="options" data-question="tf5">
+                        <div class="option" data-answer="a" data-correct="true">a) TRUE</div>
+                        <div class="option" data-answer="b">b) FALSE</div>
+                    </div>
+                </div>
+
+                <div class="question-box">
+                    <h3><span class="question-number">6</span> "Would you like...?" is a polite way to invite someone.</h3>
+                    <div class="options" data-question="tf6">
+                        <div class="option" data-answer="a" data-correct="true">a) TRUE</div>
+                        <div class="option" data-answer="b">b) FALSE</div>
+                    </div>
+                </div>
+
+                <div class="question-box">
+                    <h3><span class="question-number">7</span> When refusing an invitation, you should never give a reason.</h3>
+                    <div class="options" data-question="tf7">
+                        <div class="option" data-answer="a">a) TRUE</div>
+                        <div class="option" data-answer="b" data-correct="true">b) FALSE</div>
+                    </div>
+                </div>
+
+                <div class="question-box">
+                    <h3><span class="question-number">8</span> "Count me in!" means you accept an invitation.</h3>
+                    <div class="options" data-question="tf8">
+                        <div class="option" data-answer="a" data-correct="true">a) TRUE</div>
+                        <div class="option" data-answer="b">b) FALSE</div>
+                    </div>
+                </div>
+
+                <div class="question-box">
+                    <h3><span class="question-number">9</span> A good friend is always honest and reliable.</h3>
+                    <div class="options" data-question="tf9">
+                        <div class="option" data-answer="a" data-correct="true">a) TRUE</div>
+                        <div class="option" data-answer="b">b) FALSE</div>
+                    </div>
+                </div>
+
+                <div class="question-box">
+                    <h3><span class="question-number">10</span> "Let's..." is used to make suggestions.</h3>
+                    <div class="options" data-question="tf10">
+                        <div class="option" data-answer="a" data-correct="true">a) TRUE</div>
+                        <div class="option" data-answer="b">b) FALSE</div>
+                    </div>
+                </div>
+
+                <div class="button-group">
+                    <button class="check-answer-btn" id="checkTrueFalse">✓ Check My Answers</button>
+                    <button class="reveal-answer-btn" id="revealTrueFalse">💡 Reveal Answers</button>
+                </div>
+                <div class="feedback-message" id="trueFalseFeedback"></div>
+                <div class="score-display" id="trueFalseScore"></div>
+            </div>
+        </div>
+
+        <!-- Page 18: Word Scramble Activity (Backup) -->
+        <div class="page" id="page18">
+            <h1>🔤 Unscramble the Words!</h1>
+
+            <p class="instruction">
+                📝 <strong>Instructions:</strong> Look at the scrambled letters and find the correct word!
+                Click "Reveal Answer" if you need help.
+            </p>
+
+            <div class="question-container">
+                <div class="question-box" style="position: relative;">
+                    <h3><span class="question-number">1</span> DDYUB → A close friend</h3>
+                    <button class="reveal-answer-btn reveal-single" onclick="revealSingleAnswer(1, 'BUDDY')">💡 Reveal Answer</button>
+                    <div class="single-answer" id="answer1" style="display: none; margin-top: 15px; padding: 15px; background: #d4edda; border-radius: 10px; border: 2px solid #28a745;">
+                        <strong style="color: #155724; font-size: 1.3em;">✅ Answer: BUDDY</strong>
+                    </div>
+                </div>
+
+                <div class="question-box" style="position: relative;">
+                    <h3><span class="question-number">2</span> TSNEHO → Always telling the truth</h3>
+                    <button class="reveal-answer-btn reveal-single" onclick="revealSingleAnswer(2, 'HONEST')">💡 Reveal Answer</button>
+                    <div class="single-answer" id="answer2" style="display: none; margin-top: 15px; padding: 15px; background: #d4edda; border-radius: 10px; border: 2px solid #28a745;">
+                        <strong style="color: #155724; font-size: 1.3em;">✅ Answer: HONEST</strong>
+                    </div>
+                </div>
+
+                <div class="question-box" style="position: relative;">
+                    <h3><span class="question-number">3</span> LAOLY → Faithful friend</h3>
+                    <button class="reveal-answer-btn reveal-single" onclick="revealSingleAnswer(3, 'LOYAL')">💡 Reveal Answer</button>
+                    <div class="single-answer" id="answer3" style="display: none; margin-top: 15px; padding: 15px; background: #d4edda; border-radius: 10px; border: 2px solid #28a745;">
+                        <strong style="color: #155724; font-size: 1.3em;">✅ Answer: LOYAL</strong>
+                    </div>
+                </div>
+
+                <div class="question-box" style="position: relative;">
+                    <h3><span class="question-number">4</span> VEMOI → Watch at cinema</h3>
+                    <button class="reveal-answer-btn reveal-single" onclick="revealSingleAnswer(4, 'MOVIE')">💡 Reveal Answer</button>
+                    <div class="single-answer" id="answer4" style="display: none; margin-top: 15px; padding: 15px; background: #d4edda; border-radius: 10px; border: 2px solid #28a745;">
+                        <strong style="color: #155724; font-size: 1.3em;">✅ Answer: MOVIE</strong>
+                    </div>
+                </div>
+
+                <div class="question-box" style="position: relative;">
+                    <h3><span class="question-number">5</span> KPRA → Green place with trees</h3>
+                    <button class="reveal-answer-btn reveal-single" onclick="revealSingleAnswer(5, 'PARK')">💡 Reveal Answer</button>
+                    <div class="single-answer" id="answer5" style="display: none; margin-top: 15px; padding: 15px; background: #d4edda; border-radius: 10px; border: 2px solid #28a745;">
+                        <strong style="color: #155724; font-size: 1.3em;">✅ Answer: PARK</strong>
+                    </div>
+                </div>
+
+                <div class="question-box" style="position: relative;">
+                    <h3><span class="question-number">6</span> PPSURTO → Help someone</h3>
+                    <button class="reveal-answer-btn reveal-single" onclick="revealSingleAnswer(6, 'SUPPORT')">💡 Reveal Answer</button>
+                    <div class="single-answer" id="answer6" style="display: none; margin-top: 15px; padding: 15px; background: #d4edda; border-radius: 10px; border: 2px solid #28a745;">
+                        <strong style="color: #155724; font-size: 1.3em;">✅ Answer: SUPPORT</strong>
+                    </div>
+                </div>
+
+                <div class="question-box" style="position: relative;">
+                    <h3><span class="question-number">7</span> EFCA → Coffee place</h3>
+                    <button class="reveal-answer-btn reveal-single" onclick="revealSingleAnswer(7, 'CAFE')">💡 Reveal Answer</button>
+                    <div class="single-answer" id="answer7" style="display: none; margin-top: 15px; padding: 15px; background: #d4edda; border-radius: 10px; border: 2px solid #28a745;">
+                        <strong style="color: #155724; font-size: 1.3em;">✅ Answer: CAFE</strong>
+                    </div>
+                </div>
+
+                <div class="question-box" style="position: relative;">
+                    <h3><span class="question-number">8</span> DILAEREB → Trustworthy person</h3>
+                    <button class="reveal-answer-btn reveal-single" onclick="revealSingleAnswer(8, 'RELIABLE')">💡 Reveal Answer</button>
+                    <div class="single-answer" id="answer8" style="display: none; margin-top: 15px; padding: 15px; background: #d4edda; border-radius: 10px; border: 2px solid #28a745;">
+                        <strong style="color: #155724; font-size: 1.3em;">✅ Answer: RELIABLE</strong>
+                    </div>
+                </div>
+
+                <div class="question-box" style="position: relative;">
+                    <h3><span class="question-number">9</span> NRFIED → Person you like</h3>
+                    <button class="reveal-answer-btn reveal-single" onclick="revealSingleAnswer(9, 'FRIEND')">💡 Reveal Answer</button>
+                    <div class="single-answer" id="answer9" style="display: none; margin-top: 15px; padding: 15px; background: #d4edda; border-radius: 10px; border: 2px solid #28a745;">
+                        <strong style="color: #155724; font-size: 1.3em;">✅ Answer: FRIEND</strong>
+                    </div>
+                </div>
+
+                <div class="question-box" style="position: relative;">
+                    <h3><span class="question-number">10</span> CETAPC → Say yes</h3>
+                    <button class="reveal-answer-btn reveal-single" onclick="revealSingleAnswer(10, 'ACCEPT')">💡 Reveal Answer</button>
+                    <div class="single-answer" id="answer10" style="display: none; margin-top: 15px; padding: 15px; background: #d4edda; border-radius: 10px; border: 2px solid #28a745;">
+                        <strong style="color: #155724; font-size: 1.3em;">✅ Answer: ACCEPT</strong>
+                    </div>
+                </div>
+
+                <div style="margin-top: 30px; padding: 20px; background: #e3f2fd; border-radius: 15px; text-align: center; border: 3px solid #2196f3;">
+                    <p style="font-size: 1.3em; color: #1976d2; margin: 0;">
+                        💡 <strong>Tip:</strong> Try to solve each word before clicking "Reveal Answer"!
+                    </p>
+                </div>
+            </div>
+        </div>
+
         <!-- Navigation -->
         <div class="navigation">
             <button class="btn btn-secondary" id="prevBtn">
@@ -2184,7 +2408,7 @@
 
     <script>
         let currentPage = 1;
-        const totalPages = 16;
+        const totalPages = 18;
 
         // Audio elements
         const audioDialogue = document.getElementById('audioDialogue');
@@ -2229,15 +2453,15 @@
 
         const cardPairs = [
             { id: 1, text: '🎬 Would you like to go to the cinema?', type: 'invitation' },
-            { id: 1, text: '✅ That sounds awesome!', type: 'accept' },
-            { id: 2, text: '🏀 How about playing basketball?', type: 'invitation' },
-            { id: 2, text: '❌ I\'m sorry, but I can\'t. I must help my dad.', type: 'refuse' },
-            { id: 3, text: '🌳 Let\'s go for a walk in the park!', type: 'invitation' },
-            { id: 3, text: '✅ Yeah, that sounds fun! I\'d love to!', type: 'accept' },
+            { id: 1, text: '✅ That sounds awesome! I\'d love to!', type: 'accept' },
+            { id: 2, text: '🏀 Let\'s play basketball!', type: 'invitation' },
+            { id: 2, text: '❌ I\'m sorry, but I forgot my sports shoes.', type: 'refuse' },
+            { id: 3, text: '🌳 How about going to the park?', type: 'invitation' },
+            { id: 3, text: '✅ Yeah, that sounds fun!', type: 'accept' },
             { id: 4, text: '☕ Would you like some breakfast?', type: 'invitation' },
             { id: 4, text: '❌ No, thanks. I\'m full.', type: 'refuse' },
             { id: 5, text: '🎃 Let\'s watch a horror movie!', type: 'invitation' },
-            { id: 5, text: '❌ I\'d love to, but I don\'t like horror movies.', type: 'refuse' },
+            { id: 5, text: '❌ I\'d love to, but I don\'t like scary movies.', type: 'refuse' },
             { id: 6, text: '📚 Would you like to study together?', type: 'invitation' },
             { id: 6, text: '✅ Sure! I need to study too!', type: 'accept' }
         ];
@@ -2797,6 +3021,100 @@
             feedbackDiv.style.display = 'block';
             feedbackDiv.innerHTML = '💡 All correct answers are now revealed!';
         });
+
+        // True/False Activity (Page 17)
+        document.getElementById('checkTrueFalse').addEventListener('click', function() {
+            const questions = document.querySelectorAll('#page17 .options');
+            let correctCount = 0;
+            let allAnswered = true;
+
+            questions.forEach(questionDiv => {
+                const selected = questionDiv.querySelector('.option.selected');
+                if (!selected) {
+                    allAnswered = false;
+                    return;
+                }
+
+                const isCorrect = selected.getAttribute('data-correct') === 'true';
+                questionDiv.querySelectorAll('.option').forEach(opt => {
+                    opt.classList.remove('correct', 'incorrect');
+                });
+
+                if (isCorrect) {
+                    selected.classList.add('correct');
+                    correctCount++;
+                } else {
+                    selected.classList.add('incorrect');
+                    questionDiv.querySelector('[data-correct="true"]').classList.add('correct');
+                }
+            });
+
+            if (!allAnswered) {
+                alert('Please answer all questions before checking!');
+                return;
+            }
+
+            if (correctCount === questions.length) {
+                playSound(audioCorrect);
+                createConfetti();
+            } else {
+                playSound(audioWrong);
+            }
+
+            const feedbackDiv = document.getElementById('trueFalseFeedback');
+            const scoreDiv = document.getElementById('trueFalseScore');
+
+            scoreDiv.innerHTML = `🎯 Your Score: ${correctCount} / ${questions.length}`;
+            scoreDiv.classList.add('show');
+
+            if (correctCount === questions.length) {
+                feedbackDiv.className = 'feedback-message correct';
+                feedbackDiv.innerHTML = '🎉 Perfect! All answers are correct!';
+            } else {
+                feedbackDiv.className = 'feedback-message incorrect';
+                feedbackDiv.innerHTML = `You got ${correctCount} out of ${questions.length} correct. Try again!`;
+            }
+
+            this.disabled = true;
+        });
+
+        document.getElementById('revealTrueFalse').addEventListener('click', function() {
+            const questions = document.querySelectorAll('#page17 .options');
+            
+            questions.forEach(questionDiv => {
+                const correctOption = questionDiv.querySelector('[data-correct="true"]');
+                questionDiv.querySelectorAll('.option').forEach(opt => {
+                    opt.classList.remove('selected', 'correct', 'incorrect');
+                });
+                correctOption.classList.add('revealed', 'correct');
+            });
+
+            document.getElementById('checkTrueFalse').disabled = true;
+            this.disabled = true;
+
+            const feedbackDiv = document.getElementById('trueFalseFeedback');
+            feedbackDiv.className = 'feedback-message';
+            feedbackDiv.style.background = '#fff3cd';
+            feedbackDiv.style.color = '#856404';
+            feedbackDiv.style.border = '3px solid #ffc107';
+            feedbackDiv.style.display = 'block';
+            feedbackDiv.innerHTML = '💡 All correct answers are now revealed!';
+        });
+
+        // Word Scramble - Reveal single answer function
+        function revealSingleAnswer(questionNum, answer) {
+            const answerDiv = document.getElementById('answer' + questionNum);
+            const button = event.target;
+            
+            if (answerDiv.style.display === 'none') {
+                answerDiv.style.display = 'block';
+                button.textContent = '✅ Answer Revealed';
+                button.style.background = '#28a745';
+                button.style.cursor = 'default';
+                button.disabled = true;
+                playSound(audioClick);
+            }
+        }
 
         // Matching Activity (Page 12)
         document.querySelectorAll('#page12 .matching-item').forEach(item => {
